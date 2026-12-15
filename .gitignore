@@ -1,0 +1,9 @@
+# 截图和临时图片不入库
+screenshot.png
+*.png
+*.jpg
+*.jpeg
+
+# Python 缓存
+__pycache__/
+*.pyc
